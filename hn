@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henrys necklace</title>
+ <link rel="icon" type= "c:\Users\user\Pictures\fih.jpg" href="/favicon.png" sizes="small">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: #c94221; /* Change to any hex, rgb, or color name */
+      display: flex;
+      justify-content: center; /* Centers horizontally */
+      align-items: center;    /* Centers vertically */
+    }
+
+    img {
+      max-width: 80%;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  
+<img width="273" height="385" alt="Capture" src="https://github.com/user-attachments/assets/098d6fe4-8bf9-42d1-a8c5-7fae7b77c074" />
+
+</body>
+</html>
